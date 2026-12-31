@@ -19,6 +19,9 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      - name: Pasang ubahan
+        run: unzip -o aurora-ubahan-tahap1.zip
+
       - name: Build APK debug
         run: bash gradlew assembleDebug --no-daemon --stacktrace
 
