@@ -23,7 +23,7 @@ jobs:
         run: unzip -o aurora-ubahan-tahap1.zip
 
       - name: Build APK debug
-        run: bash gradlew assembleDebug --no-daemon --stacktrace
+        run: bash gradlew assembleVanillaDebug --no-daemon --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:
