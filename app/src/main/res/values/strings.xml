@@ -6,7 +6,7 @@
   ~ SPDX-License-Identifier: GPL-3.0-or-later
   -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name" translatable="false">"App Store (Aurora Store Mod)"</string>
+    <string name="app_name" translatable="false">"Aurora IOS Style"</string>
     <string name="about_group_community">Support and community</string>
     <string name="about_group_legal">Legal</string>
     <string name="about_group_donate">Support the project</string>
