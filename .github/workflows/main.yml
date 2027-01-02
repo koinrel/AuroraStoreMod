@@ -5,6 +5,9 @@ on:
   push:
     branches: [main, master]
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,8 +28,7 @@ jobs:
       - name: Build APK debug
         run: bash gradlew assembleVanillaDebug --no-daemon --stacktrace
 
-      - uses: actions/upload-artifact@v4
+      - uses: softprops/action-gh-release@v2
         with:
-          name: AuroraStoreMod-apk
-          path: "**/build/outputs/apk/**/*.apk"
-          if-no-files-found: error
+          tag_name: v${{ github.run_number }}
+          files: app/build/outputs/apk/vanilla/debug/*.apk
